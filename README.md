@@ -1,5 +1,4 @@
 # Testovanie-zliav
-# Testovanie-zliav
 
 Bookmarklet na overenie, či e-shopy správne prepočítavajú zľavy a nezavádzajú zákazníkov.
 
